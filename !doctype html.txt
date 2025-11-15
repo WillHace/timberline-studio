@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timberline Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Timberline Studio</h1>
+    <p>Handcrafted Woodwork with Soul</p>
+  </header>
+
+  <nav>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="gallery">
+    <h2>Product Gallery</h2>
+    <div class="gallery">
+      <div class="product-card">
+        <a href="https://www.facebook.com/marketplace/your-product-link" target="_blank">
+          <img src="images/coffee-table.jpg" alt="Live Edge Coffee Table">
+          <h3>Live Edge Coffee Table</h3>
+        </a>
+      </div>
+      <div class="product-card">
+        <a href="https://www.facebook.com/marketplace/your-product-link" target="_blank">
+          <img src="images/shelf.jpg" alt="Rustic Wall Shelf">
+          <h3>Rustic Wall Shelf</h3>
+        </a>
+      </div>
+      <!-- Add more product cards as needed -->
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Timberline Studio was born from a love of craftsmanship and the timeless beauty of wood. Every piece is handcrafted in Colorado using locally sourced hardwoods and reclaimed materials. Whether you're looking for a statement table or a cozy shelf, we build with soul and precision.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: timberlinestudio@gmail.com</p>
+    <p>Phone: (555) 123-4567</p>
+    <p>Follow us on <a href="https://www.facebook.com/yourpage" target="_blank">Facebook</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Timberline Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
